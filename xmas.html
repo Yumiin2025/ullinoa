@@ -23,7 +23,16 @@ body{font-family:var(--sans);color:var(--ink);font-weight:300;-webkit-print-colo
 
 .page{width:210mm;height:297mm;position:relative;overflow:hidden;background:var(--paper);margin:10mm auto;box-shadow:0 6px 30px rgba(60,20,30,.18);page-break-after:always;break-after:page}
 @media print{html,body{background:none}.page{margin:0;box-shadow:none}}
-@media screen and (max-width:820px){.page{zoom:calc(100vw / 820px * 1.02)}}
+@media screen and (max-width:820px){
+  body{overflow-x:hidden}
+  .page{
+    transform-origin:top left;
+    transform:scale(calc(100vw / 820px));
+    margin-left:0;margin-right:0;margin-top:3mm;
+    margin-bottom:calc(297mm * 100vw / 820px - 297mm + 3mm);
+    box-shadow:none
+  }
+}
 
 /* ---- site nav & floating WA ---- */
 .xmas-back{position:sticky;top:0;z-index:200;background:var(--wine);display:flex;align-items:center;justify-content:space-between;padding:.55rem 1.25rem;gap:1rem}
@@ -199,7 +208,7 @@ p{font-size:9.6pt;line-height:1.6}
     ullinoa.at
   </a>
   <span class="title">X-Mas 2026</span>
-  <a class="wa-top" href="https://wa.me/436769261706?text=Hallo%20Noa%2C%20ich%20habe%20den%20Weihnachtskatalog%20gesehen%20und%20m%C3%B6chte%20gerne%20bestellen%20%F0%9F%8E%84" target="_blank" rel="noopener">Jetzt bestellen</a>
+  <a class="wa-top" href="https://priller.ringana.com/limited-xmas-editions/" target="_blank" rel="noopener">Jetzt bestellen</a>
 </div>
 
 <a class="wa-float" href="https://wa.me/436769261706?text=Hallo%20Noa%2C%20ich%20habe%20den%20Weihnachtskatalog%20gesehen%20und%20m%C3%B6chte%20gerne%20bestellen%20%F0%9F%8E%84" target="_blank" rel="noopener" aria-label="WhatsApp – Jetzt bestellen">
