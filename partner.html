@@ -52,10 +52,15 @@ body.de .en-only{display:none}
 .nav-menu a.cta-nav{background:var(--moss);color:var(--cream) !important;margin-left:.75rem;padding:.4rem 1.3rem;border-radius:100px}.nav-menu a.cta-nav::after{display:none}
 
 /* HERO */
-.p-hero{position:relative;height:clamp(520px,78vh,760px);overflow:hidden;background:var(--moss) url('assets/images/Photo_UlliNoa_SoFresh.jpg') center 18%/cover no-repeat;display:flex;align-items:flex-end}
-.hero-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(30,61,58,.98) 0%,rgba(30,61,58,.85) 42%,rgba(30,61,58,.4) 65%,rgba(30,61,58,.05) 100%)}
-.hero-content{position:relative;z-index:1;padding:2.5rem 1.75rem 3rem;max-width:680px;width:100%}
-@media(min-width:600px){.hero-content{padding:3rem 3.5rem 3.5rem}}
+.p-hero{display:grid;grid-template-columns:1fr 1fr;min-height:clamp(520px,80vh,780px)}
+.hero-left{background:var(--moss);display:flex;align-items:flex-end;padding:3rem 2.5rem 3.5rem}
+.hero-content{max-width:480px}
+.hero-right{background:url('assets/images/Photo_UlliNoa_SoFresh.jpg') center 20%/cover no-repeat}
+@media(max-width:680px){
+  .p-hero{grid-template-columns:1fr;grid-template-rows:auto 56vw}
+  .hero-left{order:2;padding:2.2rem 1.5rem 2.8rem;align-items:flex-start}
+  .hero-right{order:1}
+}
 .hero-lbl{font-size:.6rem;letter-spacing:.22em;text-transform:uppercase;font-weight:500;color:rgba(114,184,174,.8);margin-bottom:.85rem;display:block}
 .hero-q{font-family:'Cormorant Garamond',serif;font-size:clamp(1.65rem,3.5vw,2.6rem);font-weight:300;line-height:1.24;color:#fff;margin-bottom:.9rem}
 .hero-q i{font-style:italic;color:#a8e8d4}
@@ -77,6 +82,11 @@ body.de .en-only{display:none}
 .sec-title i{font-style:italic;color:var(--terra)}
 .body-text{font-size:.9rem;line-height:1.78;color:var(--text)}
 .body-text p+p{margin-top:.85rem}
+
+/* FAMILY PHOTO */
+.family-img-wrap{margin-top:2.2rem;border-radius:14px;overflow:hidden;position:relative}
+.family-img{width:100%;display:block;aspect-ratio:3/2;object-fit:cover;object-position:center 30%}
+.family-caption{padding:.6rem 1.1rem;font-size:.7rem;color:var(--muted);font-style:italic;text-align:center;background:var(--cream)}
 
 /* VIDEO */
 .vid-wrap{border-radius:16px;overflow:hidden;position:relative;padding-bottom:56.25%;box-shadow:0 8px 40px rgba(30,61,58,.18)}
@@ -284,7 +294,7 @@ footer{padding:2.5rem 1.5rem;text-align:center;background:var(--white);border-to
 
   <!-- HERO -->
   <div class="p-hero">
-    <div class="hero-overlay"></div>
+    <div class="hero-left">
     <div class="hero-content">
       <span class="hero-lbl">Partner werden · ulli. noa. so. we.</span>
       <h1 class="hero-q">Lebe ich wirklich das Leben,<br>das ich will, oder<br><i>das, das von mir erwartet wird?</i></h1>
@@ -296,7 +306,9 @@ footer{padding:2.5rem 1.5rem;text-align:center;background:var(--white);border-to
         <span>komm wie du bist</span>
       </div>
     </div>
-  </div>
+    </div><!-- /hero-left -->
+    <div class="hero-right"></div>
+  </div><!-- /p-hero -->
 
   <div class="divider"></div>
 
@@ -307,7 +319,7 @@ footer{padding:2.5rem 1.5rem;text-align:center;background:var(--white);border-to
       <h2 class="sec-title">Ein Gespräch über<br><i>das, was wirklich zählt</i></h2>
       <p class="body-text" style="margin-bottom:1.1rem"><span class="de-only">Wir reden über RINGANA, über unsere Geschichten und darüber, was finanzielle Unabhängigkeit wirklich bedeutet. Schau es dir an, bevor du irgendetwas entscheidest.</span><span class="en-only">We talk about RINGANA, our stories, and what financial independence really means. Watch before you decide anything.</span></p>
       <div class="de-only vid-wrap"><iframe src="https://www.youtube.com/embed/CeuLo-aatNw" title="Ulli und Noa Zoom Call über das RINGANA Business" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-      <div class="en-only vid-wrap"><iframe src="https://www.youtube.com/embed/CeuLo-aatNw" title="Ulli and Noa Business Info Call" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+      <div class="en-only vid-wrap"><iframe src="https://www.youtube.com/embed/8wqUpiSKYR0" title="Ulli and Noa Business Info Call" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
     </div>
   </section>
 
@@ -338,6 +350,10 @@ footer{padding:2.5rem 1.5rem;text-align:center;background:var(--white);border-to
           <p class="gen-body">Ist mit RINGANA aufgewachsen, lange bevor sie lesen konnte. Opa Hans hatte die Produkte geprüft, das war Beweis genug. Hat Hope verloren, ihren Hund, an Krebs, mit fünf Jahren. Danach alles neu bewertet, was Zeit wirklich bedeutet. Mit 18 angefangen, neben Studium und Vollzeitjob aufgebaut. Master fertig, jetzt ganz hier.</p>
           <p class="gen-q">"Meine Zeit ist das Einzige, das ich nicht zurückverdienen kann."</p>
         </div>
+      </div>
+      <div class="family-img-wrap">
+        <img src="assets/images/Family-Tisch.jpg" alt="Die Familie Priller am Tisch" class="family-img">
+        <p class="family-caption">Das ist kein Marketingfoto. Das sind wir.</p>
       </div>
     </div>
   </section>
