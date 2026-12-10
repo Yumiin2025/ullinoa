@@ -159,14 +159,13 @@ body.de .en-only{display:none}
 .income-box{border:1.5px solid var(--sage);border-radius:16px;padding:1.5rem;background:rgba(114,184,174,.05)}
 .income-q{font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-style:italic;font-weight:300;color:var(--moss);line-height:1.55;margin-bottom:.65rem}
 .earn-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:.4rem;margin:1.2rem 0 .6rem}
-.ec{background:var(--terra);border-radius:10px;padding:.75rem;text-align:center}
-.ec:nth-child(2n){background:var(--sage)}
+.ec{background:var(--sage);border-radius:10px;padding:.75rem;text-align:center}
 .ea{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:#fff}
 .el{font-size:.56rem;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.75);margin-top:.12rem}
 .income-timeline{border-radius:16px;overflow:hidden;border:1.5px solid var(--sand);margin-top:1rem}
 .tl-row{display:flex;align-items:center;justify-content:space-between;padding:.9rem 1.3rem;border-bottom:1px solid var(--sand);background:#fff}
 .tl-row:last-child{border-bottom:none}
-.tl-row.hl{background:var(--terra)}
+.tl-row.hl{background:var(--sage)}
 .tl-l{font-size:.82rem;font-weight:500;color:var(--moss)}
 .tl-row.hl .tl-l{color:#fff}
 .tl-c{font-size:.68rem;color:var(--muted);margin-top:.1rem}
@@ -207,7 +206,7 @@ body.de .en-only{display:none}
 .closing-in{max-width:760px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:1rem}
 .closing-card{border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:1.5rem}
 .closing-q{font-family:'Cormorant Garamond',serif;font-size:1.05rem;font-weight:300;font-style:italic;color:#fff;line-height:1.65;margin-bottom:.65rem}
-.closing-name{font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:var(--sage)}
+.closing-name{font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.75)}
 @media(max-width:560px){.closing-in{grid-template-columns:1fr}}
 
 /* FAQ */
@@ -280,7 +279,7 @@ footer{padding:2.5rem 1.5rem;text-align:center;background:var(--white);border-to
 .ip-row{display:flex;align-items:center;gap:.75rem;margin-bottom:.7rem}
 .ip-label{font-size:.72rem;color:var(--muted);min-width:95px;flex-shrink:0}
 .ip-track{flex:1;height:8px;background:var(--sand);border-radius:100px;overflow:hidden}
-.ip-fill{height:100%;background:linear-gradient(to right,var(--sage),var(--terra));border-radius:100px;width:0;transition:width 1.4s cubic-bezier(.4,0,.2,1)}
+.ip-fill{height:100%;background:var(--sage);border-radius:100px;width:0;transition:width 1.4s cubic-bezier(.4,0,.2,1)}
 .ip-amt{font-family:'Cormorant Garamond',serif;font-size:.95rem;color:var(--moss);min-width:68px;text-align:right;white-space:nowrap}
 
 /* WA FORM PERSONAL HEADER */
@@ -428,12 +427,12 @@ footer{padding:2.5rem 1.5rem;text-align:center;background:var(--white);border-to
         <div class="r-pill"><strong>Gut für Körper &amp; Umwelt</strong>Vegan. Ohne Parabene, Silikone und synthetische Duftstoffe. Österreich, kurze Wege.</div>
         <div class="r-pill"><strong>Staatswappen</strong>Höchste österreichische Auszeichnung für ein Unternehmen. Für einen Ansatz, dem Hans als Biochemiker von Tag eins vertraut hat.</div>
       </div>
-      <div style="margin-top:1.4rem;border-radius:14px;overflow:hidden" class="reveal">
-        <img src="assets/images/ringana-products.jpg" alt="RINGANA FRESH Produkte" style="width:100%;display:block;aspect-ratio:4/3;object-fit:cover;object-position:center 40%">
-      </div>
-      <div class="hans-box">
-        <p class="hans-q">"Es hat vom ersten Tag an Sinn gemacht, was RINGANA macht. Bei der herkömmlichen Kosmetikindustrie hat noch keinen einzigen Tag Sinn gemacht, was die machen. Mit Inhaltsstoffen, die nicht gut für uns sind, nicht gut für die Umwelt sind, und einzig dafür drin sind, damit das Produkt für immer haltbar bleibt."</p>
-        <span class="hans-name">Hans · Biochemiker</span>
+      <div class="hans-box" style="display:grid;grid-template-columns:1fr 130px;gap:1rem;align-items:center">
+        <div>
+          <p class="hans-q">"Es hat vom ersten Tag an Sinn gemacht, was RINGANA macht. Bei der herkömmlichen Kosmetikindustrie hat noch keinen einzigen Tag Sinn gemacht, was die machen. Mit Inhaltsstoffen, die nicht gut für uns sind, nicht gut für die Umwelt sind, und einzig dafür drin sind, damit das Produkt für immer haltbar bleibt."</p>
+          <span class="hans-name">Hans · Biochemiker</span>
+        </div>
+        <img src="assets/images/ringana-products.jpg" alt="RINGANA FRESH Produkte" style="width:130px;height:160px;object-fit:cover;object-position:center 40%;border-radius:10px;flex-shrink:0">
       </div>
     </div>
   </section>
@@ -485,7 +484,7 @@ footer{padding:2.5rem 1.5rem;text-align:center;background:var(--white);border-to
         <p>Das Business funktioniert nur, wenn du deine Produkte wirklich kennst und liebst. Erst wenn du selbst weißt, wie sie sich anfühlen, was sie machen, erst dann kannst du ehrlich darüber reden. Und genau das verkauft sich. Deshalb legen wir jedem das Starterset Business Booster zusammen mit einem Founder Bonus Set ans Herz.</p>
       </div>
       <div style="margin-top:1.4rem;border-radius:14px;overflow:hidden" class="reveal">
-        <img src="assets/images/ulli-products.jpg" alt="Ulli mit RINGANA Produkt" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;object-position:center 25%">
+        <img src="assets/images/ulli-products.jpg" alt="Ulli mit RINGANA Produkt" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;object-position:center 20%">
       </div>
       <div class="founder-cards">
         <div class="f-card"><span class="f-card-lbl">Business Booster</span><p class="f-card-body">Markenmaterialien, Gutscheine, alles für die ersten Gespräche.</p></div>
@@ -625,7 +624,7 @@ footer{padding:2.5rem 1.5rem;text-align:center;background:var(--white);border-to
         </div>
       </div>
       <div style="margin-top:1.6rem;border-radius:14px;overflow:hidden;position:relative" class="reveal">
-        <img src="assets/images/community-stairs.jpg" alt="RINGANA Partner Community Event" style="width:100%;display:block;aspect-ratio:4/3;object-fit:cover;object-position:center 35%">
+        <img src="assets/images/community-stairs.jpg" alt="RINGANA Partner Community Event" style="width:100%;display:block;aspect-ratio:4/3;object-fit:cover;object-position:center 50%">
         <div style="position:absolute;bottom:0;left:0;right:0;padding:1rem 1.4rem;background:linear-gradient(to top,rgba(30,61,58,.8) 0%,transparent 100%)">
           <p style="font-size:.8rem;color:rgba(255,255,255,.92);font-family:'Cormorant Garamond',serif;font-style:italic;line-height:1.5">Einmal im Jahr kommen wir alle zusammen. So schaut das dann aus.</p>
         </div>
