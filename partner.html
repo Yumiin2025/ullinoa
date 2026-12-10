@@ -11,6 +11,7 @@
 <link rel="alternate" hreflang="x-default" href="https://ullinoa.at/partner.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
 <meta property="og:type" content="website"/>
 <meta property="og:url" content="https://ullinoa.at/partner.html"/>
@@ -57,7 +58,7 @@ body.de .en-only{display:none}
 .hero-content{max-width:480px}
 .hero-right{background:url('assets/images/Photo_UlliNoa_SoFresh.jpg') center 90%/cover no-repeat}
 @media(max-width:680px){
-  .p-hero{grid-template-columns:1fr;grid-template-rows:auto 56vw}
+  .p-hero{grid-template-columns:1fr;grid-template-rows:auto 70vw}
   .hero-left{order:2;padding:2.2rem 1.5rem 2.8rem;align-items:flex-start}
   .hero-right{order:1}
 }
@@ -251,13 +252,45 @@ footer{padding:2.5rem 1.5rem;text-align:center;background:var(--white);border-to
 
 /* SIDE NAV */
 .side-nav{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:200;display:none}
-@media(min-width:920px){.side-nav{display:flex}}
+@media(min-width:768px){.side-nav{display:flex}}
 .side-nav-inner{display:flex;flex-direction:column;gap:9px;align-items:center}
 .side-dot{position:relative;width:7px;height:7px;border-radius:50%;background:var(--sand);border:1.5px solid var(--sand);display:block;text-decoration:none;transition:background .22s,border-color .22s,transform .2s;cursor:pointer}
 .side-dot:hover,.side-dot.active{background:var(--moss);border-color:var(--moss)}
 .side-dot.active{transform:scale(1.35)}
 .side-dot::after{content:attr(data-label-de);position:absolute;right:calc(100% + 10px);top:50%;transform:translateY(-50%);background:var(--moss);color:var(--cream);font-family:'DM Sans',sans-serif;font-size:.67rem;font-weight:500;white-space:nowrap;padding:.22rem .6rem;border-radius:6px;opacity:0;pointer-events:none;transition:opacity .18s;letter-spacing:.03em}
 .side-dot:hover::after{opacity:1}
+
+/* SCROLL REVEAL */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+/* HOVER CARDS */
+.gen-card,.step-card,.persona-card{transition:transform .2s ease,box-shadow .2s ease}
+.gen-card:hover,.step-card:hover,.persona-card:hover{transform:translateY(-4px);box-shadow:0 10px 28px rgba(30,61,58,.1)}
+.r-pill{transition:transform .2s ease,box-shadow .2s ease}
+.r-pill:hover{transform:translateY(-2px);box-shadow:0 4px 14px rgba(30,61,58,.08)}
+
+/* HERO CTA */
+.hero-cta{display:inline-flex;align-items:center;gap:.45rem;background:var(--sage);color:var(--moss);border-radius:100px;padding:.62rem 1.4rem;font-size:.8rem;font-weight:600;text-decoration:none;margin-top:1rem;transition:background .2s,transform .15s}
+.hero-cta:hover{background:#5aab9f;transform:translateY(-1px)}
+
+/* INCOME PROGRESS */
+.income-progress{margin-top:1.2rem;padding:.85rem 0}
+.ip-row{display:flex;align-items:center;gap:.75rem;margin-bottom:.7rem}
+.ip-label{font-size:.72rem;color:var(--muted);min-width:95px;flex-shrink:0}
+.ip-track{flex:1;height:8px;background:var(--sand);border-radius:100px;overflow:hidden}
+.ip-fill{height:100%;background:var(--moss);border-radius:100px;width:0;transition:width 1.4s cubic-bezier(.4,0,.2,1)}
+.ip-amt{font-family:'Cormorant Garamond',serif;font-size:.95rem;color:var(--moss);min-width:68px;text-align:right;white-space:nowrap}
+
+/* WA FORM PERSONAL HEADER */
+.wa-form-header{display:flex;align-items:flex-start;gap:.9rem;margin-bottom:1.3rem;padding-bottom:1.1rem;border-bottom:1px solid var(--sand)}
+.wa-form-avatar{width:50px;height:50px;border-radius:50%;object-fit:cover;flex-shrink:0;border:2px solid var(--sand)}
+.wa-form-intro-name{font-size:.88rem;font-weight:500;color:var(--moss);margin-bottom:.2rem}
+.wa-form-intro-text{font-size:.82rem;line-height:1.65;color:var(--muted)}
+
+/* SECTION GRADIENT TRANSITIONS */
+.sec-fade-top{background:linear-gradient(to bottom,var(--white) 0%,var(--cream) 100%)!important}
+.sec-fade-bottom{background:linear-gradient(to bottom,var(--cream) 0%,var(--white) 100%)!important}
 
 /* FLOATING WA */
 #waFloat{position:fixed;bottom:20px;right:20px;z-index:9000;width:56px;height:56px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(37,211,102,.45),0 2px 8px rgba(0,0,0,.18);text-decoration:none;opacity:1;transition:opacity .3s,transform .2s;animation:waPulse .6s ease-in-out 3}
@@ -305,6 +338,7 @@ footer{padding:2.5rem 1.5rem;text-align:center;background:var(--white);border-to
         <span>Österreich</span>
         <span>komm wie du bist</span>
       </div>
+      <a href="#start" class="hero-cta">Erzähl mir mehr →</a>
     </div>
     </div><!-- /hero-left -->
     <div class="hero-right"></div>
@@ -360,7 +394,7 @@ footer{padding:2.5rem 1.5rem;text-align:center;background:var(--white);border-to
   <div class="divider"></div>
 
   <!-- FRAUEN -->
-  <section id="frauen" style="padding:3.5rem 1.5rem">
+  <section id="frauen" class="sec-fade-top" style="padding:3.5rem 1.5rem">
     <div class="sec" style="padding:0">
       <span class="sec-lbl">Warum das vor allem Frauen angeht</span>
       <h2 class="sec-title">Finanzielle Unabhängigkeit<br>bedeutet <i>mehr als Geld</i></h2>
@@ -379,7 +413,7 @@ footer{padding:2.5rem 1.5rem;text-align:center;background:var(--white);border-to
   <div class="divider"></div>
 
   <!-- RINGANA -->
-  <section id="ringana" style="padding:3.5rem 1.5rem;background:var(--cream)">
+  <section id="ringana" class="sec-fade-bottom" style="padding:3.5rem 1.5rem;background:var(--cream)">
     <div class="sec" style="padding:0">
       <span class="sec-lbl">Womit wir zusammenarbeiten</span>
       <h2 class="sec-title">Was RINGANA<br><i>von allem anderen</i> unterscheidet</h2>
@@ -489,6 +523,11 @@ footer{padding:2.5rem 1.5rem;text-align:center;background:var(--white);border-to
       <div class="income-box">
         <p class="income-q">"Mein erstes Ziel war, meine eigenen Produkte zu refinanzieren. In den ersten 3 Monaten, ca. 3 Stunden pro Woche, habe ich ungefähr 500 Euro vor Steuer verdient. Nach einem Jahr 800 bis 1.000 Euro im Monat. Heute, nach 7 Jahren, neben Studium und Vollzeitjob, ca. 7.000 Euro im Monat vor Steuer."</p>
         <p style="font-size:.72rem;color:var(--muted)">Noa, Partnerin seit 2017. Persönliche Ergebnisse. Verdienst variiert je nach Zeit und Konsequenz.</p>
+      </div>
+      <div class="income-progress reveal">
+        <div class="ip-row"><span class="ip-label">Start (3 Mo.)</span><div class="ip-track"><div class="ip-fill" data-width="7"></div></div><span class="ip-amt">~500 €</span></div>
+        <div class="ip-row"><span class="ip-label">Nach 1 Jahr</span><div class="ip-track"><div class="ip-fill" data-width="13"></div></div><span class="ip-amt">1.000 €</span></div>
+        <div class="ip-row"><span class="ip-label">Nach 7 Jahren</span><div class="ip-track"><div class="ip-fill" data-width="100"></div></div><span class="ip-amt">7.000 €</span></div>
       </div>
       <span class="sec-lbl" style="margin-top:1.5rem;display:block">Erste Abrechnungen aus unserem Team</span>
       <div class="earn-grid">
@@ -655,8 +694,15 @@ footer{padding:2.5rem 1.5rem;text-align:center;background:var(--white);border-to
       </div>
 
       <div class="wa-form-wrap" style="max-width:520px;margin:2rem auto 0">
-        <h3 class="wa-form-title">Lieber ein Formular?</h3>
-        <p class="wa-form-sub">Füll deinen Namen und dein Thema aus, dann tippe auf einen Button. WhatsApp öffnet sich mit deiner Nachricht, dort noch auf Senden drücken.</p>
+        <div class="wa-form-header">
+          <img src="assets/images/Photo_UlliNoa_SoFresh.jpg" alt="Noa und Ulli" class="wa-form-avatar">
+          <div>
+            <div class="wa-form-intro-name">Noa &amp; Ulli</div>
+            <p class="wa-form-intro-text">Wir lesen jede Nachricht selbst und antworten persönlich. Dein Name reicht, den Rest klären wir im Gespräch.</p>
+          </div>
+        </div>
+        <h3 class="wa-form-title">Schreib uns direkt</h3>
+        <p class="wa-form-sub">Füll deinen Namen und dein Thema aus, dann tippe auf einen Button. WhatsApp öffnet sich, dort einmal Senden drücken.</p>
         <div class="wa-form">
           <input type="text" id="pName" placeholder="Dein Name" autocomplete="given-name">
           <select id="pInterest">
@@ -775,6 +821,52 @@ function sendPartnerWA(person){
   var numbers={noa:'436769261706',ulli:'436766189426'};
   window.open('https://wa.me/'+numbers[person]+'?text='+encodeURIComponent(text),'_blank');
 }
+</script>
+<script>
+(function(){
+  if(!('IntersectionObserver' in window))return;
+
+  /* Auto-add reveal class to key elements */
+  var selectors=[
+    'section h2.sec-title',
+    'section .body-text',
+    '.gen-card','.r-pill','.step-card','.persona-card',
+    '.stat-block','.income-box','.earn-grid','.income-timeline',
+    '.granny-box','.pizza-box','.hans-box','.zero-badge',
+    '.founder-cards','.team-grid','.closing-card','.call-box',
+    '.recog-block','.wa-form-wrap','.family-img-wrap'
+  ];
+  selectors.forEach(function(sel){
+    document.querySelectorAll(sel).forEach(function(el,i){
+      el.classList.add('reveal');
+      el.style.transitionDelay=(i*0.08)+'s';
+    });
+  });
+
+  /* Reveal observer */
+  var revealObs=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        e.target.classList.add('visible');
+        revealObs.unobserve(e.target);
+      }
+    });
+  },{rootMargin:'0px 0px -60px 0px',threshold:0.08});
+  document.querySelectorAll('.reveal').forEach(function(el){revealObs.observe(el);});
+
+  /* Progress bar animation */
+  var barObs=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        e.target.querySelectorAll('.ip-fill').forEach(function(bar){
+          setTimeout(function(){bar.style.width=bar.dataset.width+'%';},200);
+        });
+        barObs.unobserve(e.target);
+      }
+    });
+  },{threshold:0.3});
+  document.querySelectorAll('.income-progress').forEach(function(el){barObs.observe(el);});
+})();
 </script>
 <!-- COOKIE BANNER -->
 <div id="cookie-banner" style="display:none;position:fixed;bottom:0;left:0;right:0;z-index:9999;background:#1e3d3a;color:#f5f0e8;padding:1.2rem 1.5rem;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;box-shadow:0 -4px 20px rgba(0,0,0,.15)">
