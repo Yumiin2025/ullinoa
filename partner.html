@@ -60,7 +60,7 @@ body.de .en-only{display:none}
 @media(max-width:680px){
   .p-hero{grid-template-columns:1fr;grid-template-rows:auto 70vw}
   .hero-left{order:2;padding:2.2rem 1.5rem 2.8rem;align-items:flex-start}
-  .hero-right{order:1}
+  .hero-right{order:1;background-position:center 80%}
 }
 .hero-lbl{font-size:.6rem;letter-spacing:.22em;text-transform:uppercase;font-weight:500;color:rgba(114,184,174,.8);margin-bottom:.85rem;display:block}
 .hero-q{font-family:'Cormorant Garamond',serif;font-size:clamp(1.65rem,3.5vw,2.6rem);font-weight:300;line-height:1.24;color:#fff;margin-bottom:.9rem}
@@ -95,9 +95,9 @@ body.de .en-only{display:none}
 
 /* GENERATIONEN */
 .gen-grid{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-top:1.3rem}
-.gen-card{background:#fff;border-radius:16px;padding:1.4rem;border:1px solid var(--sand)}
+.gen-card{background:#fff;border-radius:16px;padding:1.4rem;border:1px solid rgba(155,143,212,.18)}
 .gen-name{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:400;color:var(--moss);margin-bottom:.15rem}
-.gen-role{font-size:.59rem;letter-spacing:.1em;text-transform:uppercase;color:var(--sage-dk);display:block;margin-bottom:.6rem}
+.gen-role{font-size:.59rem;letter-spacing:.1em;text-transform:uppercase;color:var(--terra);display:block;margin-bottom:.6rem}
 .gen-body{font-size:.8rem;line-height:1.65;color:var(--text)}
 .gen-q{font-style:italic;color:var(--muted);font-size:.77rem;margin-top:.65rem;padding-top:.6rem;border-top:1px solid var(--sand);line-height:1.55}
 @media(max-width:560px){.gen-grid{grid-template-columns:1fr}}
@@ -111,8 +111,8 @@ body.de .en-only{display:none}
 
 /* RINGANA */
 .r-grid{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-top:1.2rem}
-.r-pill{background:var(--cream);border:1px solid var(--sand);border-radius:12px;padding:.9rem 1rem;font-size:.8rem;line-height:1.6;color:var(--text)}
-.r-pill strong{font-weight:500;display:block;font-size:.64rem;letter-spacing:.08em;text-transform:uppercase;color:var(--sage-dk);margin-bottom:.3rem}
+.r-pill{background:#fff;border:1px solid rgba(155,143,212,.25);border-left:3px solid var(--terra);border-radius:12px;padding:.9rem 1rem;font-size:.8rem;line-height:1.6;color:var(--text)}
+.r-pill strong{font-weight:500;display:block;font-size:.64rem;letter-spacing:.08em;text-transform:uppercase;color:var(--terra);margin-bottom:.3rem}
 .hans-box{background:var(--moss);border-radius:16px;padding:1.6rem;margin-top:1.2rem}
 .hans-q{font-family:'Cormorant Garamond',serif;font-size:1.05rem;font-weight:300;font-style:italic;color:#fff;line-height:1.65;margin-bottom:.5rem}
 .hans-name{font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--sage)}
@@ -125,7 +125,7 @@ body.de .en-only{display:none}
 .pizza-box p strong{color:#fff}
 .steps-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-top:1.2rem}
 .step-card{background:#fff;border-radius:16px;padding:1.2rem;border:1px solid var(--sand)}
-.step-num{font-family:'Cormorant Garamond',serif;font-size:2.1rem;font-weight:300;color:var(--sand);line-height:1}
+.step-num{font-family:'Cormorant Garamond',serif;font-size:2.1rem;font-weight:300;color:var(--terra);line-height:1}
 .step-title{font-size:.8rem;font-weight:500;color:var(--moss);margin:.35rem 0 .3rem}
 .step-body{font-size:.74rem;color:var(--muted);line-height:1.6}
 @media(max-width:560px){.steps-row{grid-template-columns:1fr}}
@@ -159,13 +159,14 @@ body.de .en-only{display:none}
 .income-box{border:1.5px solid var(--sage);border-radius:16px;padding:1.5rem;background:rgba(114,184,174,.05)}
 .income-q{font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-style:italic;font-weight:300;color:var(--moss);line-height:1.55;margin-bottom:.65rem}
 .earn-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:.4rem;margin:1.2rem 0 .6rem}
-.ec{background:var(--moss);border-radius:10px;padding:.75rem;text-align:center}
+.ec{background:var(--terra);border-radius:10px;padding:.75rem;text-align:center}
+.ec:nth-child(2n){background:var(--sage)}
 .ea{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:#fff}
-.el{font-size:.56rem;letter-spacing:.08em;text-transform:uppercase;color:var(--sage);margin-top:.12rem}
+.el{font-size:.56rem;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.75);margin-top:.12rem}
 .income-timeline{border-radius:16px;overflow:hidden;border:1.5px solid var(--sand);margin-top:1rem}
 .tl-row{display:flex;align-items:center;justify-content:space-between;padding:.9rem 1.3rem;border-bottom:1px solid var(--sand);background:#fff}
 .tl-row:last-child{border-bottom:none}
-.tl-row.hl{background:var(--moss)}
+.tl-row.hl{background:var(--terra)}
 .tl-l{font-size:.82rem;font-weight:500;color:var(--moss)}
 .tl-row.hl .tl-l{color:#fff}
 .tl-c{font-size:.68rem;color:var(--muted);margin-top:.1rem}
@@ -173,7 +174,7 @@ body.de .en-only{display:none}
 .tl-a{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:400;color:var(--moss);text-align:right}
 .tl-row.hl .tl-a{color:#fff}
 .tl-t{font-size:.62rem;color:var(--muted);display:block;text-align:right}
-.tl-row.hl .tl-t{color:var(--sage)}
+.tl-row.hl .tl-t{color:rgba(255,255,255,.7)}
 .granny-box{background:var(--cream);border-radius:16px;padding:1.35rem 1.5rem;border:1px solid var(--sand);margin-top:.85rem}
 .granny-q{font-family:'Cormorant Garamond',serif;font-size:1.05rem;font-style:italic;font-weight:300;color:var(--moss);line-height:1.55;margin-bottom:.45rem}
 @media(max-width:560px){.earn-grid{grid-template-columns:repeat(2,1fr)}}
@@ -279,7 +280,7 @@ footer{padding:2.5rem 1.5rem;text-align:center;background:var(--white);border-to
 .ip-row{display:flex;align-items:center;gap:.75rem;margin-bottom:.7rem}
 .ip-label{font-size:.72rem;color:var(--muted);min-width:95px;flex-shrink:0}
 .ip-track{flex:1;height:8px;background:var(--sand);border-radius:100px;overflow:hidden}
-.ip-fill{height:100%;background:var(--moss);border-radius:100px;width:0;transition:width 1.4s cubic-bezier(.4,0,.2,1)}
+.ip-fill{height:100%;background:linear-gradient(to right,var(--sage),var(--terra));border-radius:100px;width:0;transition:width 1.4s cubic-bezier(.4,0,.2,1)}
 .ip-amt{font-family:'Cormorant Garamond',serif;font-size:.95rem;color:var(--moss);min-width:68px;text-align:right;white-space:nowrap}
 
 /* WA FORM PERSONAL HEADER */
