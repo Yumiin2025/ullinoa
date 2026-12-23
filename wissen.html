@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Wissen rund um Haut, Sonne und Business | Noa &amp; Ulli</title>
+<meta name="description" content="Zeitlose Guides von Noa &amp; Ulli: Hautpflege, Sonnenschutz, Beauty von innen und unser Business. Ohne Verfallsdatum, ohne Hype.">
+<link rel="canonical" href="https://ullinoa.at/wissen.html">
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://ullinoa.at/wissen.html"/>
+<meta property="og:title" content="Wissen, das bleibt | Noa &amp; Ulli"/>
+<meta property="og:description" content="Zeitlose Guides zu Haut, Sonne, Beauty von innen und Business. Von Noa &amp; Ulli."/>
+<meta property="og:image" content="https://ullinoa.at/assets/images/wissen/sunscreen.jpg"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--cream:#f5f0e8;--sage:#72b8ae;--sage-dk:#3a8a7e;--moss:#1e3d3a;--terra:#9b8fd4;--sand:#e0d5c1;--white:#fdfaf5;--text:#2a2a24;--muted:#7a7468;--nav-h:80px;--mint:#d4efe6;--lila:#d9d3eb;--sun:#fae9c2;--ease:cubic-bezier(.2,.7,.2,1)}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--white);color:var(--text);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+[hidden]{display:none!important}
+.en-only{display:none}
+body.de .de-only{display:inline}
+body.de .en-only{display:none}
+body.en .de-only{display:none}
+body.en .en-only{display:inline}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--terra);outline-offset:3px;border-radius:6px}
+
+/* NAV (wie auf den Unterseiten) */
+.nav{position:fixed;top:0;left:0;right:0;z-index:300;height:var(--nav-h);background:rgba(253,250,245,.94);backdrop-filter:blur(20px);border-bottom:1px solid var(--sand)}
+.nav-top{display:flex;align-items:center;justify-content:space-between;padding:.5rem 1.25rem;border-bottom:1px solid rgba(224,213,193,.5);height:42px}
+.nav-logo{font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-weight:300;color:var(--moss);text-decoration:none;letter-spacing:.05em}
+.nav-logo em{font-style:italic;color:var(--terra)}
+.lang-sw{display:flex;gap:.12rem;background:var(--sand);border-radius:100px;padding:.15rem}
+.lang-btn{background:none;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;font-size:.7rem;font-weight:500;letter-spacing:.1em;color:var(--muted);padding:.28rem .75rem;border-radius:100px;transition:background .2s,color .2s}
+.lang-btn.active{background:var(--moss);color:var(--cream)}
+.nav-menu{display:flex;align-items:center;justify-content:center;padding:.25rem 1.25rem;overflow-x:auto;scrollbar-width:none;height:38px;gap:.2rem}
+.nav-menu::-webkit-scrollbar{display:none}
+.nav-menu a{font-size:.7rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-decoration:none;white-space:nowrap;padding:.3rem .9rem;transition:color .2s}
+.nav-menu a:hover{color:var(--moss)}
+.nav-menu a.cta-nav{background:var(--moss);color:var(--cream);margin-left:.6rem;padding:.4rem 1.3rem;border-radius:100px}
+.page-wrap{padding-top:var(--nav-h)}
+
+/* HERO */
+.hero{position:relative;overflow:hidden;padding:clamp(3.5rem,9vw,7rem) 1.25rem clamp(2.5rem,5vw,4rem)}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(70px);pointer-events:none;z-index:0}
+.hero::before{width:min(46vw,520px);aspect-ratio:1;right:-8%;top:-18%;background:var(--mint);opacity:.85}
+.hero::after{width:min(38vw,420px);aspect-ratio:1;left:-10%;bottom:-30%;background:var(--lila);opacity:.7}
+.hero-in{position:relative;z-index:1;max-width:1140px;margin:0 auto}
+.eyebrow{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;font-weight:500;color:var(--sage-dk);margin-bottom:1.1rem;display:flex;align-items:center;gap:.8rem}
+.eyebrow::before{content:"";width:2.2rem;height:1px;background:var(--sage-dk)}
+h1{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(3.1rem,10vw,7.4rem);line-height:.94;letter-spacing:-.025em;color:var(--moss);max-width:11ch}
+h1 em{font-style:italic;color:var(--terra);font-weight:300}
+.lede{margin-top:1.6rem;max-width:52ch;font-size:clamp(.98rem,1.6vw,1.12rem);line-height:1.75;font-weight:300;color:var(--muted)}
+
+/* TOOLBAR */
+.bar{position:sticky;top:var(--nav-h);z-index:50;background:rgba(253,250,245,.9);backdrop-filter:blur(16px);border-top:1px solid var(--sand);border-bottom:1px solid var(--sand)}
+.bar-in{max-width:1140px;margin:0 auto;padding:.8rem 1.25rem;display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.search{position:relative;flex:1 1 260px;max-width:420px}
+.search svg{position:absolute;left:1rem;top:50%;transform:translateY(-50%);width:16px;height:16px;color:var(--muted);pointer-events:none}
+.search input{width:100%;font:inherit;font-size:.9rem;padding:.78rem 1rem .78rem 2.6rem;border:1.5px solid var(--sand);border-radius:100px;background:#fff;color:var(--text);transition:border-color .2s,box-shadow .2s}
+.search input::placeholder{color:#a39b8d}
+.search input:focus{outline:none;border-color:var(--terra);box-shadow:0 0 0 4px rgba(155,143,212,.18)}
+.chips{display:flex;gap:.5rem;overflow-x:auto;scrollbar-width:none;padding:.15rem}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex-shrink:0;font:inherit;font-size:.82rem;font-weight:500;color:var(--moss);background:transparent;border:1.5px solid var(--sand);border-radius:100px;padding:.55rem 1.05rem;cursor:pointer;display:inline-flex;align-items:center;gap:.5rem;transition:background .2s,border-color .2s,color .2s,transform .2s}
+.chip:hover{border-color:var(--moss)}
+.chip b{font-weight:500;font-size:.68rem;min-width:1.35rem;height:1.35rem;border-radius:100px;display:inline-grid;place-items:center;background:var(--cream);color:var(--muted);transition:background .2s,color .2s}
+.chip[aria-pressed="true"]{background:var(--moss);border-color:var(--moss);color:var(--cream)}
+.chip[aria-pressed="true"] b{background:rgba(255,255,255,.18);color:#fff}
+.count{margin-left:auto;font-size:.78rem;color:var(--muted);white-space:nowrap}
+
+/* GRID */
+main{max-width:1140px;margin:0 auto;padding:2.2rem 1.25rem 5rem}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:1.15rem;grid-auto-flow:dense}
+.card{grid-column:span 4;display:flex;flex-direction:column;background:var(--cream);border:1px solid var(--sand);border-radius:22px;overflow:hidden;text-decoration:none;position:relative;isolation:isolate;transition:transform .45s var(--ease),box-shadow .45s var(--ease),border-color .3s;animation:rise .7s var(--ease) both;animation-delay:calc(var(--i,0)*45ms)}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 50px -18px rgba(30,61,58,.28);border-color:var(--sage)}
+.media{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--sand)}
+.media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.card:hover .media img{transform:scale(1.06)}
+.word{position:absolute;inset:0;display:grid;place-items:center;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:300;font-size:clamp(2.6rem,5vw,3.6rem);color:#fff;letter-spacing:-.01em;background:linear-gradient(135deg,var(--terra),#7a6eb4)}
+.tag{position:absolute;left:.9rem;top:.9rem;z-index:2;font-size:.62rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:.38rem .8rem;border-radius:100px;backdrop-filter:blur(8px)}
+.c-haut .tag{background:rgba(212,239,230,.94);color:var(--moss)}
+.c-sonne .tag{background:rgba(250,233,194,.95);color:#5d4a14}
+.c-innen .tag{background:rgba(217,211,235,.95);color:#40356f}
+.c-business .tag{background:rgba(30,61,58,.92);color:var(--cream)}
+.body{display:flex;flex-direction:column;flex:1;padding:1.25rem 1.4rem 1.5rem}
+.body h3{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:1.4rem;line-height:1.2;color:var(--moss);margin-bottom:.55rem;text-wrap:balance}
+.body p{font-size:.85rem;line-height:1.65;font-weight:300;color:var(--muted);flex:1;margin-bottom:1.1rem}
+.go{display:inline-flex;align-items:center;gap:.45rem;font-size:.8rem;font-weight:500;color:var(--sage-dk);transition:gap .3s var(--ease)}
+.go svg{width:14px;height:14px}
+.card:hover .go{gap:.8rem}
+.is-all .card.feat{grid-column:span 8;grid-row:span 2}
+.is-all .card.feat .media{aspect-ratio:auto;flex:1;min-height:320px}
+.is-all .card.feat .body{flex:none;padding:1.6rem 1.9rem 1.9rem}
+.is-all .card.feat .media img{object-fit:contain;padding:1.5rem}
+.is-all .card.feat p{flex:none}
+.is-all .card.feat h3{font-size:clamp(1.8rem,3.2vw,2.5rem);line-height:1.12}
+.is-all .card.feat p{font-size:.95rem;max-width:46ch}
+@media(max-width:980px){.card{grid-column:span 6}.is-all .card.feat{grid-column:span 12;grid-row:auto}.is-all .card.feat .media{aspect-ratio:16/10;min-height:0;flex:none}.is-all .card.feat .media img{padding:1rem}}
+@media(max-width:600px){.card,.is-all .card.feat{grid-column:span 12}.count{margin-left:0;width:100%}.bar{position:static}}
+
+/* EMPTY */
+.empty{text-align:center;padding:4rem 1rem}
+.empty h2{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:2rem;color:var(--moss);margin-bottom:.7rem}
+.empty p{color:var(--muted);font-size:.95rem;line-height:1.7;margin-bottom:1.4rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;font:inherit;font-size:.85rem;font-weight:500;text-decoration:none;border-radius:100px;padding:.85rem 1.8rem;transition:background .2s,color .2s,transform .2s}
+.btn-moss{background:var(--moss);color:#fff}.btn-moss:hover{background:var(--sage-dk);transform:translateY(-2px)}
+.btn-line{border:1.5px solid currentColor;color:inherit}.btn-line:hover{background:rgba(255,255,255,.12)}
+
+/* CTA */
+.cta{background:var(--moss);color:var(--cream);padding:clamp(3.5rem,7vw,5.5rem) 1.25rem;text-align:center;position:relative;overflow:hidden}
+.cta::before{content:"";position:absolute;width:420px;aspect-ratio:1;left:50%;top:-60%;transform:translateX(-50%);border-radius:50%;background:var(--terra);filter:blur(110px);opacity:.28}
+.cta-in{position:relative;max-width:640px;margin:0 auto}
+.cta h2{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(2rem,5vw,3.2rem);line-height:1.1;margin-bottom:1rem}
+.cta h2 em{font-style:italic;color:var(--sage)}
+.cta p{font-weight:300;line-height:1.7;color:rgba(245,240,232,.78);margin-bottom:1.8rem}
+.cta .row{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+.cta .btn-sage{background:var(--sage);color:var(--moss)}.cta .btn-sage:hover{background:#fff;transform:translateY(-2px)}
+footer{background:var(--moss);border-top:1px solid rgba(255,255,255,.08);padding:2.4rem 1.25rem 2.6rem;text-align:center}
+.f-names{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:300;color:#fff;margin-bottom:.5rem}
+.f-names em{font-style:italic;color:var(--terra)}
+.f-copy,.adv{font-size:.74rem;line-height:1.7;color:rgba(245,240,232,.6)}
+.f-copy a{color:inherit;text-decoration:none}.f-copy a:hover{color:#fff}
+.adv{max-width:620px;margin:.9rem auto 0}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body class="de">
+<nav class="nav" aria-label="Navigation">
+  <div class="nav-top">
+    <a class="nav-logo" href="index.html"><em>Noa</em> &amp; Ulli</a>
+    <div class="lang-sw">
+      <button class="lang-btn active" onclick="setLang('de')">DE</button>
+      <button class="lang-btn" onclick="setLang('en')">EN</button>
+    </div>
+  </div>
+  <div class="nav-menu">
+    <a href="index.html"><span class="de-only">&#8592; Startseite</span><span class="en-only">&#8592; Home</span></a>
+    <a href="partner.html"><span class="de-only">Das Business</span><span class="en-only">The Business</span></a>
+    <a href="quiz.html"><span class="de-only">Routine-Quiz</span><span class="en-only">Routine quiz</span></a>
+    <a href="https://priller.ringana.com/alle-produkte" target="_blank" rel="noopener" class="cta-nav">Shop</a>
+  </div>
+</nav>
+
+<div class="page-wrap">
+  <header class="hero">
+    <div class="hero-in">
+      <p class="eyebrow"><span class="de-only">Wissen</span><span class="en-only">Knowledge</span></p>
+      <h1><span class="de-only">Wissen, das <em>bleibt.</em></span><span class="en-only">Knowledge that <em>lasts.</em></span></h1>
+      <p class="lede"><span class="de-only">Keine News, kein Verfallsdatum. Hier steht, was wir über Pflege, Sonne, Ernährung und unser Business wirklich weitergeben möchten.</span><span class="en-only">No news, no expiry date. This is what we truly want to pass on about skincare, sun, nutrition and our business.</span></p>
+    </div>
+  </header>
+
+  <div class="bar">
+    <div class="bar-in">
+      <label class="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Suchen: Sonnenschutz, Toner, Business …" aria-label="Suchen">
+      </label>
+      <div class="chips" id="chips" role="group" aria-label="Themen"></div>
+      <p class="count" id="count" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <main>
+    <div class="grid is-all" id="grid"></div>
+    <div class="empty" id="empty" hidden>
+      <h2><span class="de-only">Dazu haben wir noch nichts geschrieben.</span><span class="en-only">We haven't written about that yet.</span></h2>
+      <p><span class="de-only">Frag uns einfach direkt, wir antworten persönlich.</span><span class="en-only">Just ask us directly, we reply personally.</span></p>
+      <a class="btn btn-moss" href="https://wa.me/436769261706" target="_blank" rel="noopener"><span class="de-only">Auf WhatsApp fragen</span><span class="en-only">Ask on WhatsApp</span></a>
+    </div>
+  </main>
+
+  <section class="cta">
+    <div class="cta-in">
+      <h2><span class="de-only">Fehlt dir <em>etwas?</em></span><span class="en-only">Missing <em>something?</em></span></h2>
+      <p><span class="de-only">Schreib uns, was du wissen möchtest. Aus guten Fragen machen wir den nächsten Beitrag.</span><span class="en-only">Tell us what you'd like to know. Good questions become our next guide.</span></p>
+      <div class="row">
+        <a class="btn btn-sage" href="https://wa.me/436769261706" target="_blank" rel="noopener"><span class="de-only">Schreib uns</span><span class="en-only">Message us</span></a>
+        <a class="btn btn-line" href="quiz.html"><span class="de-only">Zum Routine-Quiz</span><span class="en-only">Routine quiz</span></a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <p class="f-names"><em>Noa</em> &amp; Ulli</p>
+  <p class="f-copy">Independent RINGANA Partners &middot; <a href="https://ullinoa.at">ullinoa.at</a> &middot; <a href="/impressum.html">Impressum</a> &middot; <a href="/datenschutz.html">Datenschutz</a></p>
+  <p class="adv"><span class="de-only">Werbung | Noa &amp; Ulli sind unabhängige RINGANA Partnerinnen. Erfahrungsberichte sind individuell. Kosmetika und Nahrungsergänzungsmittel sind keine Arzneimittel.</span><span class="en-only">Ad | Noa &amp; Ulli are independent RINGANA Partners. Personal experiences are individual. Cosmetics and food supplements are not medicines.</span></p>
+</footer>
+
+<script src="wissen-data.js"></script>
+<script>
+(function(){
+  var W = window.WISSEN, lang = 'de', cat = 'all', q = '';
+  var grid = document.getElementById('grid'), chipsEl = document.getElementById('chips'),
+      input = document.getElementById('q'), countEl = document.getElementById('count'), emptyEl = document.getElementById('empty');
+  var ARROW = '<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 7h10M7 2l5 5-5 5"/></svg>';
+  var L = {
+    de: { all: 'Alle', read: 'Lesen', one: 'Beitrag', many: 'Beiträge', ph: 'Suchen: Sonnenschutz, Toner, Business …', aria: 'Suchen' },
+    en: { all: 'All',  read: 'Read',  one: 'guide',   many: 'guides',   ph: 'Search: sunscreen, toner, business …', aria: 'Search' }
+  };
+  function norm(s){ return (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+
+  function buildCards(){
+    grid.innerHTML = '';
+    W.items.forEach(function(it, i){
+      var c = W.cats[it.cat], t = it[lang];
+      var a = document.createElement('a');
+      a.className = 'card c-' + it.cat + (it.feat ? ' feat' : '');
+      a.href = t.u; a.dataset.cat = it.cat; a.style.setProperty('--i', i);
+      a.dataset.search = norm([it.de.t, it.de.d, it.en.t, it.en.d, c.de, c.en].join(' '));
+      var media = it.img === null
+        ? '<div class="word" aria-hidden="true">' + it.word + '</div>'
+        : '<img src="assets/images/wissen/' + it.id + '.jpg" alt="" loading="lazy" style="object-position:' + (it.pos || '50% 50%') + '">';
+      a.innerHTML = '<div class="media">' + media + '<span class="tag">' + c[lang] + '</span></div>' +
+        '<div class="body"><h3>' + t.t + '</h3><p>' + t.d + '</p><span class="go">' + L[lang].read + ' ' + ARROW + '</span></div>';
+      grid.appendChild(a);
+    });
+  }
+
+  function buildChips(){
+    var counts = { all: W.items.length };
+    W.items.forEach(function(it){ counts[it.cat] = (counts[it.cat] || 0) + 1; });
+    var keys = ['all'].concat(Object.keys(W.cats));
+    chipsEl.innerHTML = keys.map(function(k){
+      var label = k === 'all' ? L[lang].all : W.cats[k][lang];
+      return '<button type="button" class="chip" data-cat="' + k + '" aria-pressed="' + (k === cat) + '">' + label + ' <b>' + counts[k] + '</b></button>';
+    }).join('');
+  }
+
+  function apply(){
+    var cards = grid.children, n = 0;
+    for (var i = 0; i < cards.length; i++){
+      var ok = (cat === 'all' || cards[i].dataset.cat === cat) && (!q || cards[i].dataset.search.indexOf(q) > -1);
+      cards[i].hidden = !ok; if (ok) n++;
+    }
+    grid.classList.toggle('is-all', cat === 'all' && !q);
+    emptyEl.hidden = n > 0;
+    countEl.textContent = n + ' ' + (n === 1 ? L[lang].one : L[lang].many);
+    Array.prototype.forEach.call(chipsEl.children, function(b){ b.setAttribute('aria-pressed', String(b.dataset.cat === cat)); });
+  }
+
+  chipsEl.addEventListener('click', function(e){
+    var b = e.target.closest('.chip'); if (!b) return;
+    cat = b.dataset.cat;
+    history.replaceState(null, '', cat === 'all' ? location.pathname : '#' + cat);
+    apply();
+  });
+  input.addEventListener('input', function(){ q = norm(input.value.trim()); apply(); });
+
+  window.setLang = function(l){
+    lang = (l === 'en') ? 'en' : 'de';
+    document.body.className = lang; document.documentElement.lang = lang;
+    try { localStorage.setItem('lang', lang); } catch(e){}
+    document.querySelectorAll('.lang-btn').forEach(function(b){ b.classList.toggle('active', b.textContent.trim().toLowerCase() === lang); });
+    input.placeholder = L[lang].ph; input.setAttribute('aria-label', L[lang].aria);
+    buildCards(); buildChips(); apply();
+  };
+
+  var h = location.hash.replace('#', '');
+  if (W.cats[h]) cat = h;
+  var saved = 'de'; try { saved = localStorage.getItem('lang') || 'de'; } catch(e){}
+  setLang(saved);
+})();
+</script>
+</body>
+</html>

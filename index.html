@@ -514,12 +514,30 @@ body.edit-mode .post-actions{display:flex}
 .disc-lbl{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sage-dk);font-weight:500;text-align:center;margin-bottom:.7rem}
 .disc-title{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,5vw,3.2rem);font-weight:300;text-align:center;color:var(--moss);margin-bottom:2.6rem;line-height:1.15}
 .disc-title em{font-style:italic;color:var(--terra)}
-.disc-feature{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding:1.5rem 2rem;margin-bottom:1.4rem;border-radius:var(--radius);text-decoration:none;color:#fbf6ef;background:linear-gradient(135deg,#6c1430 0%,#8d2049 65%,#a8834a 100%);transition:transform .3s,box-shadow .3s}
-.disc-feature:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(108,20,48,.3)}
-.disc-feature-tag{font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(217,191,140,.9);margin-bottom:.3rem}
+.disc-feature{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding:1.5rem 2rem;margin-bottom:1.4rem;border-radius:var(--radius);text-decoration:none;color:#fbf6ef;background:#1e3d3a;transition:transform .3s,box-shadow .3s}
+.disc-feature{display:none}.has-strip .disc-feature{display:flex}
+.disc-feature:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(30,61,58,.3)}
+.disc-feature-tag{font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:#d4efe6;margin-bottom:.3rem}
 .disc-feature-title{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:400;line-height:1.2;margin-bottom:.35rem}
 .disc-feature-desc{font-size:.84rem;font-weight:300;line-height:1.6;color:rgba(243,234,223,.82);max-width:560px}
-.disc-feature-btn{flex-shrink:0;font-size:.8rem;font-weight:500;color:#d9bf8c;border:1.5px solid rgba(217,191,140,.55);border-radius:100px;padding:.6rem 1.3rem;white-space:nowrap}
+.disc-feature-btn{flex-shrink:0;font-size:.8rem;font-weight:500;color:#d4efe6;border:1.5px solid rgba(212,239,230,.55);border-radius:100px;padding:.6rem 1.3rem;white-space:nowrap}
+.disc-wissen{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:1.5rem;margin-bottom:1.4rem;padding:2rem 2.2rem;border-radius:var(--radius);background:#d4efe6;color:#1e3d3a;text-decoration:none;overflow:hidden;position:relative;transition:transform .3s,box-shadow .3s}
+.disc-wissen:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(30,61,58,.18)}
+.dw-tag{font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:#3a8a7e;margin-bottom:.5rem}
+.dw-title{font-family:'Cormorant Garamond',serif;font-size:clamp(1.7rem,3vw,2.3rem);font-weight:400;line-height:1.12;margin-bottom:.6rem}
+.dw-title em{font-style:italic;color:#8370c2}
+.dw-desc{font-size:.88rem;font-weight:300;line-height:1.65;max-width:46ch;margin-bottom:1.1rem;color:#2f4f4b}
+.dw-btn{display:inline-block;font-size:.8rem;font-weight:500;color:#fff;background:#1e3d3a;border-radius:100px;padding:.6rem 1.3rem}
+.dw-stack{display:flex;justify-content:flex-end;padding-right:.5rem}
+.dw-stack img{width:clamp(84px,12vw,128px);aspect-ratio:3/4;object-fit:cover;border-radius:16px;border:3px solid #d4efe6;box-shadow:0 12px 28px -10px rgba(30,61,58,.4);margin-left:-1.6rem;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.dw-stack img:nth-child(1){transform:rotate(-5deg) translateY(8px)}
+.dw-stack img:nth-child(2){transform:translateY(-8px);z-index:1}
+.dw-stack img:nth-child(3){transform:rotate(5deg) translateY(8px)}
+.disc-wissen:hover .dw-stack img:nth-child(1){transform:rotate(-8deg) translate(-6px,4px)}
+.disc-wissen:hover .dw-stack img:nth-child(2){transform:translateY(-14px)}
+.disc-wissen:hover .dw-stack img:nth-child(3){transform:rotate(8deg) translate(6px,4px)}
+@media(max-width:760px){.disc-wissen{grid-template-columns:1fr;padding:1.6rem 1.5rem}.dw-stack{justify-content:flex-start;padding-left:1.6rem}}
+@media(prefers-reduced-motion:reduce){.dw-stack img{transition:none}}
 @media(max-width:680px){.disc-feature{flex-direction:column;align-items:flex-start;padding:1.4rem 1.5rem}}
 .disc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
 @media(max-width:980px){.disc-grid{grid-template-columns:repeat(2,1fr)}}
@@ -816,26 +834,24 @@ body.edit-mode #waFloat{display:none}
 @keyframes waPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
 #waFloat.wa-hidden{opacity:0;pointer-events:none}
 
-/* SUMMER SALE STRIP */
-:root{--strip-h:48px}
-@media(max-width:599px){:root{--strip-h:72px}}
-#sale-strip{position:fixed;top:0;left:0;right:0;z-index:350;height:var(--strip-h);background:linear-gradient(100deg,#6c1430 0%,#8d2049 55%,#a8834a 100%);display:flex;align-items:center}
-.ss-inner{width:100%;max-width:1160px;margin:0 auto;padding:0 1.25rem;display:flex;align-items:center;justify-content:space-between;gap:.6rem}
-@media(max-width:599px){.ss-inner{padding:.5rem 1rem;flex-wrap:wrap;gap:.3rem}}
-.ss-left{display:flex;align-items:center;gap:.5rem;min-width:0;flex-wrap:wrap}
-.ss-badge{font-size:.58rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:rgba(255,255,255,.9);background:rgba(0,0,0,.15);border-radius:100px;padding:.2rem .6rem;white-space:nowrap;flex-shrink:0}
-.ss-today{font-size:.72rem;color:rgba(255,255,255,.82);white-space:nowrap;flex-shrink:0}
-.ss-product{font-size:.82rem;font-weight:600;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:300px}
-@media(max-width:599px){.ss-product{max-width:190px;font-size:.78rem}}
-.ss-right{display:flex;align-items:center;gap:.7rem;flex-shrink:0}
-.ss-btn{background:rgba(255,255,255,.2);color:#fff;border:1.5px solid rgba(255,255,255,.52);border-radius:100px;padding:.28rem .85rem;font-size:.7rem;font-weight:600;text-decoration:none;white-space:nowrap;transition:background .18s}
-.ss-btn:hover{background:rgba(255,255,255,.36)}
-.ss-wa{font-size:.68rem;color:rgba(255,255,255,.78);text-decoration:none;white-space:nowrap;transition:color .15s}
-.ss-wa:hover{color:#fff}
-.ss-code{font-size:.68rem;color:rgba(255,255,255,.9);white-space:nowrap;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.4);border-radius:100px;padding:.2rem .7rem;letter-spacing:.02em}
-.ss-code strong{font-weight:700;color:#fff}
-@media(max-width:499px){.ss-code{display:none}}
-@media(max-width:599px){.ss-wa{display:none}}
+/* AKTUELL STRIP (Daten: aktuell.js) */
+:root{--strip-h:0px}
+:root.has-strip{--strip-h:44px}
+#sale-strip{display:none;position:fixed;top:0;left:0;right:0;z-index:350;height:var(--strip-h);background:#d4efe6;border-bottom:1px solid rgba(30,61,58,.1);align-items:center}
+.has-strip #sale-strip{display:flex}
+.ss-inner{width:100%;max-width:1160px;margin:0 auto;padding:0 1.25rem;display:flex;align-items:center;justify-content:space-between;gap:.8rem}
+.ss-left{display:flex;align-items:center;gap:.65rem;min-width:0}
+.ss-badge{font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:#fff;background:#8370c2;border-radius:100px;padding:.28rem .7rem;white-space:nowrap;flex-shrink:0}
+.ss-product{font-size:.82rem;font-weight:500;color:#1e3d3a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.ss-right{display:flex;align-items:center;gap:.6rem;flex-shrink:0}
+.ss-btn{background:#1e3d3a;color:#fff;border-radius:100px;padding:.34rem .95rem;font-size:.72rem;font-weight:600;text-decoration:none;white-space:nowrap;transition:background .2s,transform .2s}
+.ss-btn:hover{background:#3a8a7e;transform:translateY(-1px)}
+.ss-btn:focus-visible{outline:2px solid #8370c2;outline-offset:2px}
+.ss-code{font-size:.68rem;color:#1e3d3a;white-space:nowrap;background:rgba(255,255,255,.7);border:1px dashed rgba(30,61,58,.4);border-radius:100px;padding:.22rem .7rem;letter-spacing:.04em}
+.ss-code strong{font-weight:700}
+@media(max-width:699px){.ss-code{display:none}.ss-inner{padding:0 .9rem}.ss-product{font-size:.76rem}}
+@media(max-width:420px){.ss-badge{display:none}}
+body.de .ss-badge.en-only,body.en .ss-badge.de-only{display:none}
 /* push nav + hero down to make room for strip */
 .nav{top:var(--strip-h)!important}
 .hero{margin-top:calc(var(--nav-h) + var(--strip-h))!important}
@@ -854,40 +870,12 @@ body.edit-mode #waFloat{display:none}
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Organization","name":"Noa & Ulli, RINGANA Frischepartnerinnen","url":"https://ullinoa.at","logo":"https://ullinoa.at/og-preview.jpg","description":"Natürliche Frischekosmetik ohne Konservierungsstoffe von RINGANA. Ehrliche Erfahrungen, echte Community aus Österreich.","address":{"@type":"PostalAddress","addressCountry":"AT"},"sameAs":["https://www.instagram.com/ulli.noa.so.we"]}
   </script>
-<script>document.write('<scr'+'ipt src="sale-today.js?v='+new Date().toISOString().slice(0,10).replace(/-/g,'')+'b"><\/scr'+'ipt>')</script>
+<script src="aktuell.js"></script>
 </head>
 <body class="de">
 
-<!-- ============================================================
-  🌞 SUMMER SALE STRIP — täglich updaten: sale-today.js bearbeiten
-  ============================================================ -->
-<div id="sale-strip" role="region" aria-label="RINGANA X-Mas 2026">
-  <div class="ss-inner">
-    <div class="ss-left">
-      <span class="ss-badge">🎄 X-Mas 2026</span>
-      <strong class="ss-product de-only">Weihnachtskatalog ist da · limitierte Editions ab 19.10.</strong>
-      <strong class="ss-product en-only">X-Mas Catalogue is live · limited editions from 19.10.</strong>
-    </div>
-    <div class="ss-right">
-      <a href="/xmas.html" class="ss-btn de-only" onclick="gtag('event','xmas_strip_click',{'label':'katalog_de'})">Zum Katalog →</a>
-      <a href="/xmas-en.html" class="ss-btn en-only" onclick="gtag('event','xmas_strip_click',{'label':'katalog_en'})">See Catalogue →</a>
-      <a href="https://wa.me/436769261706?text=Hallo%20Noa%2C%20ich%20habe%20den%20Weihnachtskatalog%20gesehen%20und%20m%C3%B6chte%20gerne%20bestellen%20%F0%9F%8E%84" target="_blank" rel="noopener" class="ss-wa de-only">Bestellen? WhatsApp</a>
-      <a href="https://wa.me/436769261706?text=Hi%20Noa%2C%20I%20just%20saw%20the%20X-Mas%20catalogue%20and%20I%27d%20love%20to%20order%20%F0%9F%8E%84" target="_blank" rel="noopener" class="ss-wa en-only">Order? WhatsApp</a>
-      <span class="ss-code de-only"><strong>PRILLER20</strong></span>
-    </div>
-  </div>
-</div>
-<script>
-(function(){
-  var s=window.SALE_TODAY; if(!s)return;
-  var isEN=document.body.classList.contains('en');
-  var name=isEN?(s.product_en||s.product_de):s.product_de;
-  var el=document.getElementById('ss-name'); if(el)el.textContent=name;
-  ['ss-btn-de','ss-btn-en'].forEach(function(id){
-    var a=document.getElementById(id); if(a&&s.shop_url)a.href=s.shop_url;
-  });
-})();
-</script>
+<!-- Aktuell-Zeile: Inhalt und Ablaufdatum in aktuell.js -->
+<div id="sale-strip" role="region" aria-label="Aktuell"></div>
 
 <!-- NAV -->
 <nav class="nav">
@@ -906,11 +894,11 @@ body.edit-mode #waFloat{display:none}
     </div>
   </div>
   <div class="nav-menu">
-    <a href="blog.html" class="" style="display:none"><span class="en-only">Blog</span><span class="de-only">Blog</span></a>
-    <div class="nav-dot"></div>
     <a href="#start" class=""><span class="en-only">Start here</span><span class="de-only">Starte hier</span></a>
     <div class="nav-dot"></div>
     <a href="#entdecken" class=""><span class="en-only">Explore</span><span class="de-only">Entdecken</span></a>
+    <div class="nav-dot"></div>
+    <a href="wissen.html" class=""><span class="en-only">Knowledge</span><span class="de-only">Wissen</span></a>
     <div class="nav-dot"></div>
     <a href="#join" class=""><span class="en-only">Join us</span><span class="de-only">Mitmachen</span></a>
     <div class="nav-dot"></div>
@@ -1065,6 +1053,20 @@ Was ist der Business Booster?</p><div class="post-footer"><span class="post-more
         <p class="disc-feature-desc"><span class="de-only">Limitierte Weihnachts-Editions von RINGANA: Seife, Sets, Glow und das große Spa-Highlight. Solange der Vorrat reicht.</span><span class="en-only">Limited RINGANA Christmas editions: soap, sets, glow and the big spa highlight. While stocks last.</span></p>
       </div>
       <span class="disc-feature-btn"><span class="de-only">Katalog ansehen →</span><span class="en-only">View catalogue →</span></span>
+    </a>
+
+    <a class="disc-wissen reveal" href="wissen.html">
+      <div>
+        <p class="dw-tag"><span class="de-only">Wissen</span><span class="en-only">Knowledge</span></p>
+        <h3 class="dw-title"><span class="de-only">Pflege, Sonne, Business: <em>Wissen, das bleibt</em></span><span class="en-only">Skin, sun, business: <em>knowledge that lasts</em></span></h3>
+        <p class="dw-desc"><span class="de-only">Unsere Guides zu Haut, Sonnenschutz, Beauty von innen und zu unserem Business. Zeitlos und zum Nachlesen.</span><span class="en-only">Our guides on skin, sun care, beauty from within and our business. Timeless and made for reference.</span></p>
+        <span class="dw-btn"><span class="de-only">Alle Guides ansehen →</span><span class="en-only">Browse all guides →</span></span>
+      </div>
+      <div class="dw-stack" aria-hidden="true">
+        <img src="assets/images/wissen/sunscreen.jpg" alt="" loading="lazy">
+        <img src="assets/images/wissen/bty.jpg" alt="" loading="lazy">
+        <img src="assets/images/wissen/handcream.jpg" alt="" loading="lazy">
+      </div>
     </a>
 
     <div class="disc-grid">

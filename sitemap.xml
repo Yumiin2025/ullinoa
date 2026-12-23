@@ -13,12 +13,6 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://ullinoa.at/blog.html</loc>
-    <lastmod>2026-06-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://ullinoa.at/story.html</loc>
     <lastmod>2026-06-02</lastmod>
     <changefreq>monthly</changefreq>
@@ -47,18 +41,6 @@
     <lastmod>2026-07-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://ullinoa.at/blog-neupartnerpromo-juli.html</loc>
-    <lastmod>2026-07-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://ullinoa.at/blog-neupartnerpromo-juli-en.html</loc>
-    <lastmod>2026-07-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://ullinoa.at/blog-abc-kur.html</loc>
@@ -97,26 +79,8 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ullinoa.at/blog-neupartnerpromo-june.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://ullinoa.at/blog-neupartnerpromo-june-en.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://ullinoa.at/blog-fresh-handcream.html</loc>
     <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://ullinoa.at/blog-drinks-summer.html</loc>
-    <lastmod>2026-06-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -133,20 +97,8 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ullinoa.at/blog-vatertag.html</loc>
-    <lastmod>2026-06-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://ullinoa.at/blog-toner.html</loc>
     <lastmod>2026-05-31</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://ullinoa.at/blog-neupartnerpromo.html</loc>
-    <lastmod>2026-05-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -169,12 +121,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ullinoa.at/blog-sommerpromo.html</loc>
-    <lastmod>2026-04-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://ullinoa.at/blog-rabatt.html</loc>
     <lastmod>2026-04-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -193,12 +139,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ullinoa.at/blog-drinks-summer-en.html</loc>
-    <lastmod>2026-06-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://ullinoa.at/blog-podcast-folge4-en.html</loc>
     <lastmod>2026-06-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -207,12 +147,6 @@
   <url>
     <loc>https://ullinoa.at/blog-our-generation-en.html</loc>
     <lastmod>2026-06-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://ullinoa.at/blog-vatertag-en.html</loc>
-    <lastmod>2026-06-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -247,9 +181,9 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ullinoa.at/blog-summersale.html</loc>
-    <lastmod>2026-08-03</lastmod>
+    <loc>https://ullinoa.at/wissen.html</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
 </urlset>
