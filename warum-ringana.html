@@ -109,6 +109,46 @@ footer{padding:2.5rem 1.5rem;text-align:center;background:var(--white);border-to
 @media(max-width:600px){.pillars{grid-template-columns:1fr 1fr}}
 .pull{border-left:3px solid var(--terra);padding:.2rem 0 .2rem 1.2rem;margin:1.6rem 0;font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-style:italic;line-height:1.6;color:var(--moss)}
 .pull small{display:block;font-family:'DM Sans',sans-serif;font-style:normal;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:.5rem}
+
+/* WARUM v2 */
+.wh{position:relative;overflow:hidden;background:#d4efe6;padding:clamp(2.5rem,6vw,4.5rem) 1.25rem clamp(2.5rem,6vw,4.5rem)}
+.wh::before{content:"";position:absolute;width:min(55vw,560px);aspect-ratio:1;right:-12%;bottom:-35%;border-radius:50%;background:#d9d3eb;filter:blur(60px);opacity:.9}
+.wh-in{position:relative;max-width:1080px;margin:0 auto;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,5vw,4rem);align-items:center}
+.wh .back-link{color:#3a8a7e;margin-bottom:1.6rem}.wh .back-link:hover{color:#1e3d3a}
+.wh .article-lbl{color:#3a8a7e}
+.wh h1{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(2.8rem,8vw,5.6rem);line-height:.98;letter-spacing:-.02em;color:#1e3d3a;margin-bottom:1.3rem}
+.wh h1 em{font-style:italic;color:#8370c2}
+.wh-lead{font-size:clamp(.98rem,1.5vw,1.1rem);line-height:1.8;color:#2f4f4b;max-width:48ch;margin-bottom:1.5rem}
+.wh-chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.wh-chips span{font-size:.78rem;font-weight:500;color:#1e3d3a;background:rgba(255,255,255,.72);border-radius:100px;padding:.5rem 1rem}
+.wh-photo{position:relative;justify-self:center;width:min(100%,380px)}
+.wh-photo img{display:block;width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:28px;box-shadow:0 30px 60px -24px rgba(30,61,58,.45);transform:rotate(1.5deg)}
+.wh-photo::after{content:"";position:absolute;inset:-12px 12px 12px -12px;border:1.5px solid rgba(131,112,194,.55);border-radius:30px;z-index:-1}
+.w-sec{max-width:1040px;margin:0 auto;padding:clamp(2.8rem,6vw,4.5rem) 1.25rem 0}
+.w-h{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.12;color:#1e3d3a;margin-bottom:1rem}
+.w-h em{font-style:italic;color:#8370c2}
+.w-eye{font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:#3a8a7e;margin-bottom:.7rem}
+.w-p{font-size:1rem;line-height:1.85;color:var(--text);max-width:60ch;margin-bottom:1rem}
+.w-split{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.expiry{background:#fae9c2;border-radius:24px;padding:1.8rem 1.6rem;text-align:center;transform:rotate(-2deg);box-shadow:0 18px 40px -22px rgba(30,61,58,.35)}
+.expiry small{display:block;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:#7a5a12;margin-bottom:.6rem}
+.expiry b{display:block;font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(1.5rem,3vw,2rem);line-height:1.2;color:#1e3d3a}
+.expiry span{display:block;font-size:.82rem;line-height:1.6;color:#5b4a1d;margin-top:.7rem}
+.vals{display:grid;grid-template-columns:repeat(5,1fr);gap:.7rem;margin:1.6rem 0}
+.val{background:var(--cream);border:1px solid var(--sand);border-radius:18px;padding:1.2rem .8rem;text-align:center;font-family:'Cormorant Garamond',serif;font-size:1.15rem;line-height:1.25;color:#1e3d3a;transition:transform .35s,background .3s}
+.val:hover{transform:translateY(-4px);background:#d4efe6}
+.pill4{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin:1.6rem 0 0}
+.pill4 div{border-radius:20px;padding:1.6rem .6rem;text-align:center;font-family:'Cormorant Garamond',serif;font-size:clamp(1.2rem,2.6vw,1.7rem);color:#1e3d3a}
+.pill4 div:nth-child(1){background:#d4efe6}.pill4 div:nth-child(2){background:#d9d3eb}.pill4 div:nth-child(3){background:#fae9c2}.pill4 div:nth-child(4){background:#e7e2d6}
+.story{background:#d9d3eb;margin-top:clamp(3rem,7vw,5rem);padding:clamp(3rem,7vw,5.5rem) 1.25rem}
+.story-in{max-width:760px;margin:0 auto}
+.story-q{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(2rem,5.5vw,3.6rem);line-height:1.08;color:#1e3d3a;margin-bottom:2rem}
+.story-q em{font-style:italic;color:#6a56b4}
+.story p{font-size:1rem;line-height:1.9;color:#2a2a24;margin-bottom:1.1rem}
+.story .sig{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.4rem;color:#1e3d3a;margin-top:1.4rem}
+.w-end{max-width:760px;margin:0 auto;padding:3rem 1.25rem 5rem}
+@media(max-width:820px){.wh-in,.w-split{grid-template-columns:1fr}.wh-photo{width:min(78%,320px)}.vals{grid-template-columns:repeat(2,1fr)}.vals .val:last-child{grid-column:span 2}.pill4{grid-template-columns:repeat(2,1fr)}}
+@media(prefers-reduced-motion:reduce){.val{transition:none}}
 </style>
 </head>
 <body>
@@ -133,78 +173,121 @@ footer{padding:2.5rem 1.5rem;text-align:center;background:var(--white);border-to
 
 <div class="page-wrap">
 
-  <div class="article-hero">
-    <div class="article-hero-inner">
-      <a href="index.html#entdecken" class="back-link"><span class="de-only">&#8592; Zur&uuml;ck zur Startseite</span><span class="en-only">&#8592; Back to home</span></a>
-      <p class="article-lbl"><span class="de-only">Die Marke</span><span class="en-only">The brand</span></p>
-      <h1 class="article-title"><span class="de-only">Warum RINGANA?</span><span class="en-only">Why RINGANA?</span></h1>
-      <p class="article-meta"><span class="de-only">Von Noa &amp; Ulli &middot; RINGANA Partnerinnen aus &Ouml;sterreich</span><span class="en-only">By Noa &amp; Ulli &middot; RINGANA Partners from Austria</span></p>
+<div class="de-only">
+  <header class="wh">
+    <div class="wh-in">
+      <div>
+        <a href="index.html#entdecken" class="back-link">&#8592; Zur&uuml;ck zur Startseite</a>
+        <p class="article-lbl">Die Marke</p>
+        <h1>Warum <em>RINGANA?</em></h1>
+        <p class="wh-lead">RINGANA beschreibt sein Konzept als weltweit einzigartig: ultrafrische Hightech-Produkte, rein aus Natur und Wissenschaft, ganz ohne k&uuml;nstliche Konservierungsstoffe.</p>
+        <div class="wh-chips"><span>Ohne k&uuml;nstliche Konservierungsstoffe</span><span>Vegan &amp; tierversuchsfrei</span><span>Eigenes Labor in &Ouml;sterreich</span></div>
+      </div>
+      <div class="wh-photo"><img src="assets/images/ringana-products.jpg" alt="RINGANA FRESH Produkte: scrub, eye serum und anti wrinkle serum" loading="eager"></div>
     </div>
-  </div>
+  </header>
 
-  <img src="assets/images/ringana-products.jpg" alt="RINGANA FRESH Produkte" class="article-img" style="object-position:center 55%" loading="eager">
-
-  <div class="article-body">
-
-    <div class="de-only">
-    <p>RINGANA arbeitet anders als die meisten Marken, die du kennst. Hier sind die Gr&uuml;nde, warum wir dabei sind und warum wir dahinterstehen.</p>
-
-    <h2>Frisch statt lange haltbar</h2>
-    <p>RINGANA verzichtet auf k&uuml;nstliche Konservierungsstoffe. Deshalb tr&auml;gt jedes Produkt ein klares Ablaufdatum. F&uuml;r uns ist das der sichtbarste Beweis daf&uuml;r, wie frisch die Produkte sind. Statt F&uuml;llstoffen und Stabilisatoren setzt RINGANA auf hochkonzentrierte pflanzliche Wirkstoffe.</p>
-
-    <h2>Haltung, die man nachlesen kann</h2>
-    <ul>
-      <li>Vegan und ohne Tierversuche</li>
-      <li>Nachhaltig verpackt</li>
-      <li>Hergestellt im eigenen Labor in &Ouml;sterreich</li>
-      <li>Mit dem &ouml;sterreichischen Staatswappen ausgezeichnet</li>
-    </ul>
-    <p>RINGANA beschreibt seinen Ansatz mit der Strategie <strong>FRESH IMPACT</strong>. Sie steht auf vier S&auml;ulen:</p>
-    <div class="pillars"><div class="pillar">Planet</div><div class="pillar">People</div><div class="pillar">Promise</div><div class="pillar">Product</div></div>
-
-    <h2>Warum wir dabei sind</h2>
-    <div class="pull">Ich kenne RINGANA, seit ich ein Baby bin. Je &auml;lter ich wurde, desto klarer wurde mir, warum: Ich wei&szlig;, was drin ist, und ich teile die Werte dahinter. F&uuml;r mich ist RINGANA keine Option unter vielen. Es ist eine klare Entscheidung.<small>Noa</small></div>
-    <p>Aus dieser Entscheidung ist unser Business entstanden. Wenn du wissen m&ouml;chtest, wie es funktioniert, erkl&auml;ren wir es dir ehrlich und ohne Druck.</p>
-    <p><a href="partner.html" class="btn-pill">Das Business kennenlernen</a><a href="https://priller.ringana.com/alle-produkte" target="_blank" rel="noopener" class="btn-pill btn-outline-pill">Produkte entdecken</a></p>
+  <section class="w-sec">
+    <div class="w-split">
+      <div>
+        <p class="w-eye">Frisch</p>
+        <h2 class="w-h">Frisch statt <em>lange haltbar.</em></h2>
+        <p class="w-p">Jedes Produkt tr&auml;gt ein klares Ablaufdatum. F&uuml;r uns ist das der sichtbarste Beweis daf&uuml;r, wie frisch die Produkte sind.</p>
+        <p class="w-p">Statt F&uuml;llstoffen und Stabilisatoren setzt RINGANA auf hochkonzentrierte Antioxidantien und pflanzliche Wirkstoffe.</p>
+      </div>
+      <div class="expiry"><small>Auf jeder Packung</small><b>Ein Ablaufdatum, kein Geheimnis.</b><span>Frische, die man nachlesen kann.</span></div>
     </div>
+  </section>
 
-    <div class="en-only">
-    <p>RINGANA works differently from most brands you know. Here is why we are part of it and why we stand behind it.</p>
+  <section class="w-sec">
+    <p class="w-eye">Haltung</p>
+    <h2 class="w-h">Mehr als Hautpflege. <em>Eine Philosophie.</em></h2>
+    <p class="w-p">Bei RINGANA geht es nicht nur um Pflege oder Nahrungserg&auml;nzung, sondern um einen ganzheitlichen Ansatz. Modernste Forschung trifft auf echten Respekt: f&uuml;r die Natur, f&uuml;r Menschen und f&uuml;r unseren Planeten.</p>
+    <div class="vals"><div class="val">Vegan</div><div class="val">Tierversuchsfrei</div><div class="val">Nachhaltig verpackt</div><div class="val">Eigenes Labor in &Ouml;sterreich</div><div class="val">&Ouml;sterreichisches Staatswappen</div></div>
+    <p class="w-p">Alles wird mit h&ouml;chster Transparenz im eigenen Labor in &Ouml;sterreich hergestellt.</p>
+  </section>
 
-    <h2>Fresh instead of long shelf life</h2>
-    <p>RINGANA does without artificial preservatives. That's why every product carries a clear expiry date. For us it is the most visible proof of how fresh the products are. Instead of fillers and stabilisers, RINGANA relies on highly concentrated plant-based active ingredients.</p>
+  <section class="w-sec">
+    <p class="w-eye">FRESH IMPACT</p>
+    <h2 class="w-h">Vier S&auml;ulen, <em>ein Ansatz.</em></h2>
+    <p class="w-p">So beschreibt RINGANA seine Strategie.</p>
+    <div class="pill4"><div>Planet</div><div>People</div><div>Promise</div><div>Product</div></div>
+  </section>
 
-    <h2>Values you can look up</h2>
-    <ul>
-      <li>Vegan and cruelty-free</li>
-      <li>Sustainably packaged</li>
-      <li>Made in their own lab in Austria</li>
-      <li>Awarded the Austrian State Coat of Arms</li>
-    </ul>
-    <p>RINGANA describes its approach with the strategy <strong>FRESH IMPACT</strong>. It rests on four pillars:</p>
-    <div class="pillars"><div class="pillar">Planet</div><div class="pillar">People</div><div class="pillar">Promise</div><div class="pillar">Product</div></div>
-
-    <h2>Why we are part of it</h2>
-    <div class="pull">I've known RINGANA since I was a baby. The older I got, the clearer it became why: I know what's in it, and I share the values behind it. For me, RINGANA isn't one option among many. It's a clear decision.<small>Noa</small></div>
-    <p>Our business grew out of that decision. If you'd like to know how it works, we'll explain it honestly and without pressure.</p>
-    <p><a href="partner.html" class="btn-pill">Get to know the business</a><a href="https://priller.ringana.com/alle-produkte" target="_blank" rel="noopener" class="btn-pill btn-outline-pill">Discover products</a></p>
+  <section class="story">
+    <div class="story-in">
+      <p class="w-eye" style="color:#40356f">Warum wir dabei sind</p>
+      <h2 class="story-q">F&uuml;r mich ist RINGANA keine Option. <em>Es ist eine klare Entscheidung.</em></h2>
+      <p>Seit ich ein Baby bin, habe ich nichts anderes bekommen. Je &auml;lter ich wurde, desto klarer wurde mir: Ich werde auch nie etwas anderes verwenden. Denn wenn man einmal wei&szlig;, was in so vielen Produkten wirklich steckt, will man gar nichts anderes mehr probieren.</p>
+      <p>RINGANA hat f&uuml;r mich vom ersten Tag an Sinn gemacht. Keine aggressiven Chemikalien. Kein Greenwashing. Keine Kompromisse. Frische, ehrliche Produkte, die sich dabei auch noch richtig gut anf&uuml;hlen.</p>
+      <p>Es geht nicht nur darum, wie sich meine Haut anf&uuml;hlt. Es ist das tiefe Vertrauen, das ich aufgebaut habe. Ich wei&szlig;, was drin ist, und ich bin im Einklang mit meinen Werten: Nachhaltigkeit, Fairness und ein Leben, das sich echt anf&uuml;hlt.</p>
+      <p>Denn wenn du einmal wei&szlig;t, was m&ouml;glich ist, kannst du es nicht mehr &bdquo;nicht wissen&ldquo;.</p>
+      <p class="sig">Noa</p>
     </div>
+  </section>
+</div>
+<div class="en-only">
+  <header class="wh">
+    <div class="wh-in">
+      <div>
+        <a href="index.html#entdecken" class="back-link">&#8592; Back to home</a>
+        <p class="article-lbl">The brand</p>
+        <h1>Why <em>RINGANA?</em></h1>
+        <p class="wh-lead">RINGANA describes its concept as unique in the world: ultra-fresh high-tech products, purely from nature and science, entirely without artificial preservatives.</p>
+        <div class="wh-chips"><span>No artificial preservatives</span><span>Vegan &amp; cruelty-free</span><span>Own lab in Austria</span></div>
+      </div>
+      <div class="wh-photo"><img src="assets/images/ringana-products.jpg" alt="RINGANA FRESH products: scrub, eye serum and anti wrinkle serum" loading="eager"></div>
+    </div>
+  </header>
 
+  <section class="w-sec">
+    <div class="w-split">
+      <div>
+        <p class="w-eye">Fresh</p>
+        <h2 class="w-h">Fresh instead of <em>long shelf life.</em></h2>
+        <p class="w-p">Every product carries a clear expiry date. For us it is the most visible proof of how fresh the products are.</p>
+        <p class="w-p">Instead of fillers and stabilisers, RINGANA relies on highly concentrated antioxidants and plant-based active ingredients.</p>
+      </div>
+      <div class="expiry"><small>On every pack</small><b>An expiry date, no secret.</b><span>Freshness you can read.</span></div>
+    </div>
+  </section>
+
+  <section class="w-sec">
+    <p class="w-eye">Values</p>
+    <h2 class="w-h">More than skincare. <em>A philosophy.</em></h2>
+    <p class="w-p">RINGANA is not only about care or supplements, but about a holistic approach. Cutting-edge research meets genuine respect: for nature, for people and for our planet.</p>
+    <div class="vals"><div class="val">Vegan</div><div class="val">Cruelty-free</div><div class="val">Sustainably packaged</div><div class="val">Own lab in Austria</div><div class="val">Austrian State Coat of Arms</div></div>
+    <p class="w-p">Everything is made with the highest transparency in their own lab in Austria.</p>
+  </section>
+
+  <section class="w-sec">
+    <p class="w-eye">FRESH IMPACT</p>
+    <h2 class="w-h">Four pillars, <em>one approach.</em></h2>
+    <p class="w-p">This is how RINGANA describes its strategy.</p>
+    <div class="pill4"><div>Planet</div><div>People</div><div>Promise</div><div>Product</div></div>
+  </section>
+
+  <section class="story">
+    <div class="story-in">
+      <p class="w-eye" style="color:#40356f">Why we are part of it</p>
+      <h2 class="story-q">For me, RINGANA is not an option. <em>It is a clear decision.</em></h2>
+      <p>I have used nothing else since I was a baby. The older I got, the clearer it became: I will never use anything else. Once you know what is really in so many products, you simply don't want to try anything else.</p>
+      <p>RINGANA made sense to me from day one. No harsh chemicals. No greenwashing. No compromises. Fresh, honest products that feel really good, too.</p>
+      <p>It is not only about how my skin feels. It is the deep trust I have built. I know what is in it, and I am in line with my values: sustainability, fairness and a life that feels real.</p>
+      <p>Because once you know what is possible, you can't &ldquo;not know&rdquo; anymore.</p>
+      <p class="sig">Noa</p>
+    </div>
+  </section>
+</div>
+
+  <div class="w-end">
+    <p style="margin-bottom:1.5rem"><a href="partner.html" class="btn-pill"><span class="de-only">Das Business kennenlernen</span><span class="en-only">Get to know the business</span></a><a href="https://priller.ringana.com/alle-produkte" target="_blank" rel="noopener" class="btn-pill btn-outline-pill"><span class="de-only">Jetzt durch alle Produkte st&ouml;bern</span><span class="en-only">Browse all products</span></a></p>
     <div class="article-cta">
-      <h3 class="de-only">Fragen oder neugierig?</h3>
-      <h3 class="en-only">Questions or curious?</h3>
-      <p class="de-only">Schreib uns direkt, wir antworten pers&ouml;nlich. Oder mach das Routine-Quiz.</p>
-      <p class="en-only">Write to us directly, we reply personally. Or take the routine quiz.</p>
-      <a href="https://wa.me/436769261706" target="_blank" rel="noopener" class="btn-primary">
-        <span class="de-only">&#128172; Schreib uns</span>
-        <span class="en-only">&#128172; Message us</span>
-      </a>
-      <a href="quiz.html" class="btn-outline">
-        <span class="de-only">Zum Routine-Quiz</span>
-        <span class="en-only">Routine quiz</span>
-      </a>
+      <h3 class="de-only">Fragen oder neugierig?</h3><h3 class="en-only">Questions or curious?</h3>
+      <p class="de-only">Schreib uns direkt, wir antworten pers&ouml;nlich. Oder mach das Routine-Quiz.</p><p class="en-only">Write to us directly, we reply personally. Or take the routine quiz.</p>
+      <a href="https://wa.me/436769261706" target="_blank" rel="noopener" class="btn-primary"><span class="de-only">&#128172; Schreib uns</span><span class="en-only">&#128172; Message us</span></a>
+      <a href="quiz.html" class="btn-outline"><span class="de-only">Zum Routine-Quiz</span><span class="en-only">Routine quiz</span></a>
     </div>
-
     <div class="voucher-block">
         <div class="voucher-top">
           <p class="v-label">Dein Willkommens-Gutschein</p>
@@ -220,8 +303,8 @@ footer{padding:2.5rem 1.5rem;text-align:center;background:var(--white);border-to
         </div>
       </div>
 
+    
     <p class="adv-note"><span class="de-only">Werbung | Noa &amp; Ulli sind unabh&auml;ngige RINGANA Partnerinnen. Erfahrungsberichte sind individuell. Kosmetika und Nahrungserg&auml;nzungsmittel sind keine Arzneimittel. Nahrungserg&auml;nzungsmittel ersetzen keine ausgewogene und abwechslungsreiche Ern&auml;hrung.</span><span class="en-only">Ad | Noa &amp; Ulli are independent RINGANA Partners. Personal experiences are individual. Cosmetics and food supplements are not medicines. Food supplements are not a substitute for a balanced and varied diet.</span></p>
-
   </div>
 </div>
 
