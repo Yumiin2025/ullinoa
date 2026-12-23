@@ -297,6 +297,25 @@ footer{padding:2.5rem 1.5rem;text-align:center;background:var(--white);border-to
 #waFloat:hover{transform:scale(1.08)}
 @keyframes waPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
 #waFloat.wa-hidden{opacity:0;pointer-events:none}
+
+/* BOARD-INHALTE */
+.uni-sec{padding:3.5rem 1.5rem;background:#d9d3eb}
+.uni-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.8rem;margin:1.6rem 0 0}
+.uni-card{background:rgba(255,255,255,.7);border-radius:18px;padding:1.1rem 1.2rem}
+.uni-card b{font-family:'Cormorant Garamond',serif;font-size:2.2rem;font-weight:300;color:#6a56b4;line-height:1;display:block;margin-bottom:.15rem}
+.uni-card strong{display:block;font-size:.82rem;color:var(--moss);margin-bottom:.3rem}
+.uni-card span{font-size:.82rem;line-height:1.6;color:var(--text)}
+.gain-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:.8rem;margin:1.6rem 0 0}
+.gain{background:var(--cream);border:1px solid var(--sand);border-radius:18px;padding:1.2rem 1.3rem}
+.gain:nth-child(3n+1){background:#d4efe6;border-color:transparent}.gain:nth-child(3n+2){background:#fae9c2;border-color:transparent}
+.gain strong{display:block;font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:400;color:var(--moss);margin-bottom:.35rem}
+.gain span{font-size:.84rem;line-height:1.65;color:var(--text)}
+.nm-box{background:var(--cream);border:1px solid var(--sand);border-radius:20px;padding:1.6rem 1.6rem;margin-top:1.3rem}
+.nm-box p+p{margin-top:.8rem}
+.facts-det{margin-top:1.2rem;background:#fff;border:1px solid var(--sand);border-radius:16px;padding:.2rem 1.2rem}
+.facts-det summary{cursor:pointer;padding:.9rem 0;font-weight:500;font-size:.9rem;color:var(--moss)}
+.facts-det ul{list-style:none;padding:0 0 1rem}
+.facts-det li{font-size:.86rem;line-height:1.65;padding:.45rem 0;border-top:1px solid var(--sand)}
 </style>
 </head>
 <body>
@@ -403,6 +422,16 @@ footer{padding:2.5rem 1.5rem;text-align:center;background:var(--white);border-to
         <div class="stat-num">70%</div>
         <div class="body-text">aller Menschen im weltweiten Direktvertrieb sind Frauen. Das ist kein Zufall. Es ist, weil dieses Modell etwas ermöglicht, das andere selten tun: ein Leben, das um dich herum gebaut ist, nicht umgekehrt.</div>
       </div>
+      <details class="facts-det">
+        <summary>Die Zahlen dahinter (Österreich)</summary>
+        <ul>
+          <li>Mehr als jede zweite Frau (51,6 %) arbeitet in Teilzeit, meist nicht freiwillig, sondern weil Familie, Betreuung oder unbezahlte Aufgaben es verlangen.</li>
+          <li>Der Gender Pay Gap lag 2024 bei 18,3 %. Bei den Pensionen beträgt der Unterschied 39,7 %.</li>
+          <li>Frauen leisten weltweit 76 % der unbezahlten Care-Arbeit.</li>
+          <li>Die „Motherhood Penalty“: Schon vier Jahre nach der Geburt verdienen Mütter im Schnitt 30.000 € weniger als gleichaltrige Frauen ohne Kind.</li>
+          <li>Pink Tax: Produkte, die für Frauen vermarktet werden, kosten oft bis zu 50 % mehr, obwohl sie identisch sind.</li>
+        </ul>
+      </details>
       <div class="quote-line">
         <p>"Wir dürfen immer noch zu selten laut sagen, dass wir mehr wollen. Mehr Zeit. Mehr Freiheit. Mehr Einfluss auf das eigene Leben."</p>
         <cite>Ulli</cite>
@@ -650,6 +679,56 @@ footer{padding:2.5rem 1.5rem;text-align:center;background:var(--white);border-to
   </div>
 
   <div class="divider"></div>
+
+  <!-- UNICORN -->
+  <section id="unicorn" class="uni-sec">
+    <div class="sec" style="padding:0">
+      <span class="sec-lbl" style="color:#40356f">Was uns antreibt</span>
+      <h2 class="sec-title">Ich bin ein <i>Unicorn.</i></h2>
+      <div class="body-text">
+        <p>Frauen tragen bereits eine unglaubliche Kraft in sich. Wir kümmern uns, organisieren, arbeiten, halten so viel zusammen, oft im Hintergrund und ohne Anerkennung oder Bezahlung. Wir haben beschlossen, genau diese Energie für uns zu nutzen: um etwas zu erschaffen, das Freiheit, Wachstum und echte Entscheidungsmöglichkeiten schenkt.</p>
+        <p>Dieses Business bedeutet für uns nicht verkaufen, sondern teilen. Inspirieren. Frauen stärken. Und neue Wege öffnen. Und das ist unser Team Unicorns:</p>
+      </div>
+      <div class="uni-grid">
+        <div class="uni-card"><b>U</b><strong>Unique</strong><span>Ich muss nicht irgendwo reinpassen. Meine Individualität ist meine Superkraft.</span></div>
+        <div class="uni-card"><b>N</b><strong>Natural</strong><span>Ich wähle Ehrlichkeit, Nachhaltigkeit und Authentizität in allem, was ich tue.</span></div>
+        <div class="uni-card"><b>I</b><strong>Independent</strong><span>Ich übernehme Verantwortung für mein Leben und erschaffe mir meine eigenen Möglichkeiten.</span></div>
+        <div class="uni-card"><b>C</b><strong>Connected</strong><span>Ich glaube an Sisterhood, Gemeinschaft und daran, dass wir uns gegenseitig groß machen.</span></div>
+        <div class="uni-card"><b>O</b><strong>Open-minded</strong><span>Ich schätze Vielfalt. Unterschiedliche Geschichten, Hintergründe und Träume machen uns stärker.</span></div>
+        <div class="uni-card"><b>R</b><strong>Resilient</strong><span>Ich gebe nicht auf. Ich wachse an jeder Herausforderung und komme stärker zurück.</span></div>
+        <div class="uni-card"><b>N</b><strong>Nurturing</strong><span>Ich führe mit Herz, Empathie und Integrität. Für andere und für mich selbst.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GEWONNEN -->
+  <section id="gewonnen" style="padding:3.5rem 1.5rem">
+    <div class="sec" style="padding:0">
+      <span class="sec-lbl">Was das Business uns gegeben hat</span>
+      <h2 class="sec-title">Mehr als ein Nebenjob: <i>ein Werkzeug für Freiheit</i></h2>
+      <div class="body-text"><p>Ein Weg, der nicht fragt: Was darfst du arbeiten? Sondern: Wie willst du leben? Was wäre, wenn Arbeit nicht mehr einschränkt, sondern Möglichkeiten schafft?</p></div>
+      <div class="gain-grid">
+        <div class="gain"><strong>Freiheit</strong><span>Wann, wo und wie du arbeitest, entscheidest du selbst. Kein Ein- und Ausstempeln, nur Flexibilität und Sinn.</span></div>
+        <div class="gain"><strong>Verbindung</strong><span>Du bist Teil von SoWe, einem Netzwerk aus inspirierenden Frauen, die Zusammenarbeit statt Konkurrenz leben.</span></div>
+        <div class="gain"><strong>Faires Einkommen</strong><span>Ein transparentes, ethisches Provisionssystem. Du tauschst nicht mehr nur Zeit gegen Geld, sondern kannst dir etwas aufbauen, das mit dir wächst. Ergebnisse variieren und hängen von deinem Einsatz ab.</span></div>
+        <div class="gain"><strong>Tools, Onboarding und Mentoring</strong><span>Schritt für Schritt, egal woher du kommst. Du brauchst keine Vorkenntnisse und wirst vom ersten Tag an begleitet, in deinem Tempo.</span></div>
+        <div class="gain"><strong>Sinn und Werte</strong><span>Eine Marke, die für Frische, Qualität, Ehrlichkeit, Nachhaltigkeit und Respekt steht. Für dich, für andere, für unseren Planeten.</span></div>
+        <div class="gain"><strong>Persönliches Wachstum</strong><span>Du lernst, entwickelst dich weiter und baust echtes Selbstvertrauen auf, durch Mentoring, Mindset-Arbeit und echte Erfahrungen.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NETWORK MARKETING -->
+  <section id="networkmarketing" style="padding:3.5rem 1.5rem;background:var(--cream)">
+    <div class="sec" style="padding:0">
+      <span class="sec-lbl">Fairer Vertrieb</span>
+      <h2 class="sec-title">Was ist <i>Network Marketing?</i></h2>
+      <div class="body-text"><p>Network Marketing ist für viele noch mit Vorurteilen behaftet. Wer genauer hinschaut, erkennt ein modernes, faires und flexibles Arbeitsmodell im Sinne von New Work: ein Weg, der Sinn, Freiheit und persönliches Wachstum verbindet und zeigt, dass Erfolg heute auch anders aussehen darf.</p></div>
+      <div class="nm-box body-text">
+        <p><strong>Der entscheidende Unterschied:</strong> Bei illegalen Schneeballsystemen verdient man nur durch das Werben neuer Teilnehmer. Im Network Marketing verdient man durch den echten Verkauf von hochwertigen Produkten mit realem Mehrwert.</p>
+      </div>
+    </div>
+  </section>
 
   <!-- FAQ -->
   <section id="faq" style="padding:3.5rem 1.5rem">
